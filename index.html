@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ParkSmart | Find, book and manage parking</title>
+<meta name="description" content="ParkSmart shows live free slots across your city's lots, reserves one for you in three steps, and gives operators a clear view of every bay.">
+<style>html,body{background:#0a0f2e!important;color:#fff}</style>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='white'/%3E%3Cpath d='M10 21V7h5.2a4.3 4.3 0 0 1 0 8.6H10' fill='none' stroke='%230a0a0a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body style="background:#0a0f2e;color:#fff">
+<div class="menu-backdrop" id="backdrop"></div>
+
+<section class="hero-wrap" id="top">
+  <video class="hero-video" id="bgv" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260624_210218_173f8eba-17ff-4e27-972b-d128af25bf49.mp4" type="video/mp4">
+  </video>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="page">
+    <header class="header" role="banner">
+      <a class="logo appear appear--scale" href="#top" aria-label="ParkSmart home" style="--d:.08s">
+        <svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#ff8a3d"/><path d="M10 21V7h5.2a4.3 4.3 0 0 1 0 8.6H10" fill="none" stroke="#1c0b00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Park<b>Smart</b></span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a class="pill appear appear--scale" style="--d:.16s" href="#how">How it works</a>
+        <a class="pill appear appear--soft" style="--d:.28s" href="#lots">Live lots</a>
+        <a class="pill appear appear--scale" style="--d:.40s" href="#operators">For operators</a>
+      </nav>
+      <a class="btn btn-solid header-cta appear appear--scale" style="--d:.34s" href="app.html#/login?role=driver">Sign in</a>
+      <button class="burger" id="burger" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu"><i></i><i></i><i></i></button>
+    </header>
+
+    <main class="hero">
+      <div class="hero-copy">
+        <p class="badge appear appear--pop" style="--d:.22s"><svg class="badge-star" width="16" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.6C12.55 2.6 12.88 3.15 13.08 4.7c.62 4.7 1.52 5.6 6.22 6.22 1.55.2 2.1.53 2.1 1.08s-.55.88-2.1 1.08c-4.7.62-5.6 1.52-6.22 6.22-.2 1.55-.53 2.1-1.08 2.1s-.88-.55-1.08-2.1c-.62-4.7-1.52-5.6-6.22-6.22C3.15 12.88 2.6 12.55 2.6 12s.55-.88 2.1-1.08c4.7-.62 5.6-1.52 6.22-6.22C11.12 3.15 11.45 2.6 12 2.6Z"/></svg>Live availability, demo data</p>
+        <h1>
+          <span class="line appear appear--mask" style="--d:.42s">Find a spot <em>before</em> you</span>
+          <span class="line appear appear--mask" style="--d:.62s">reach the gate.</span>
+        </h1>
+        <p class="lede appear appear--soft" style="--d:.82s">ParkSmart shows which slots are free right now, holds one for you in three steps, and gives lot operators a clear view of every bay.</p>
+        <div class="actions">
+          <a class="btn btn-solid btn-hero appear appear--btn" style="--d:.96s" href="app.html#/login?role=driver">Find parking</a>
+          <a class="btn btn-ghost btn-hero appear appear--side" style="--d:1.1s" href="app.html#/login?role=driver&amp;mode=register">Create account</a>
+        </div>
+      </div>
+    </main>
+
+    <div class="stats" role="region" aria-label="Live figures">
+      <p class="stat appear appear--stat" style="--d:1.12s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8e8e8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17v2M18 17v2M4 13l1.6-4.6A2 2 0 0 1 7.5 7h9a2 2 0 0 1 1.9 1.4L20 13v4H4z"/></svg><span><b id="n-free">--</b> free slots right now</span></p>
+      <p class="stat appear appear--stat" style="--d:1.28s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8e8e8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>4</b> lots online across the city</span></p>
+      <p class="stat appear appear--stat" style="--d:1.44s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8e8e8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>3 steps</b> from search to ticket</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS: sticky stacking cards (signature) -->
+<section class="sec" id="how" aria-labelledby="how-h">
+  <div class="sec-in">
+    <p class="eyebrow reveal">01 / How it works</p>
+    <h2 class="sec-title reveal" id="how-h">Three steps. <em>No circling.</em></h2>
+    <div class="stack" id="stack">
+      <article class="scard" style="--i:0">
+        <div class="scard-copy"><span class="step-n">1</span><h3>Pick a free slot</h3><p>The map shows every bay right now. Green is free, dark is taken, striped is reserved. Icons back up the colours, so nobody has to guess.</p></div>
+        <div class="mock mock-grid" id="mock-grid" aria-hidden="true"></div>
+      </article>
+      <article class="scard" style="--i:1">
+        <div class="scard-copy"><span class="step-n">2</span><h3>Pay on one screen</h3><p>Choose a time, confirm your plate and pay. Mistakes are caught as you type, and the total updates before you commit.</p></div>
+        <div class="mock mock-pay" aria-hidden="true">
+          <div class="mrow"><span>Slot</span><b>A7, Central Plaza</b></div>
+          <div class="mrow"><span>When</span><b>Today, 18:00 to 20:00</b></div>
+          <div class="mrow"><span>Rs 120 x 2 hr</span><b>Rs 240</b></div>
+          <div class="mrow mtot"><span>Total</span><b>Rs 240</b></div>
+          <div class="mbtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Paid</div>
+        </div>
+      </article>
+      <article class="scard" style="--i:2">
+        <div class="scard-copy"><span class="step-n">3</span><h3>Show the code at the gate</h3><p>Your ticket holds the entry code. Need more time? Extend from the same card. Plans change? Cancel, and undo if you slipped.</p></div>
+        <div class="mock mock-ticket" aria-hidden="true"><div id="mock-qr"></div><b>PS-10428</b><span>Slot A7 &middot; 18:00 to 20:00</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE LOTS -->
+<section class="sec" id="lots" aria-labelledby="lots-h">
+  <div class="sec-in">
+    <p class="eyebrow reveal">02 / Live lots</p>
+    <h2 class="sec-title reveal" id="lots-h">What is free <em>right now.</em></h2>
+    <p class="sec-lede reveal">These numbers move every few seconds, the same way they do inside the app. They are simulated demo data.</p>
+    <div class="lot-row" id="lot-row"></div>
+  </div>
+</section>
+
+<!-- OPERATORS -->
+<section class="sec" id="operators" aria-labelledby="ops-h">
+  <div class="sec-in ops">
+    <div class="ops-copy">
+      <p class="eyebrow reveal">03 / For operators</p>
+      <h2 class="sec-title reveal" id="ops-h">Every bay, <em>at a glance.</em></h2>
+      <p class="sec-lede reveal">One dashboard shows occupancy across all lots, flags the ones filling up, and lets you close a slot or change a rate in two taps. Everything can be undone.</p>
+      <ul class="ticks reveal">
+        <li>Live occupancy ring and per-lot bars</li>
+        <li>Alerts when a lot is almost full</li>
+        <li>Sortable bookings table with search</li>
+        <li>Close slots for maintenance, edit hourly rates</li>
+      </ul>
+      <a class="btn btn-solid btn-hero reveal" href="app.html#/login?role=admin">Open operator demo</a>
+    </div>
+    <div class="dash reveal" aria-hidden="true" id="dash"></div>
+  </div>
+</section>
+
+<!-- CLOSER -->
+<section class="closer" aria-labelledby="end-h">
+  <div class="ghost" aria-hidden="true">PARK</div>
+  <div class="closer-in">
+    <h2 id="end-h" class="reveal">Stop circling. <em>Start parking.</em></h2>
+    <div class="actions reveal">
+      <a class="btn btn-solid btn-hero" href="app.html#/login?role=driver">Find parking</a>
+      <a class="btn btn-ghost btn-hero" href="app.html#/login?role=admin">I run a lot</a>
+    </div>
+  </div>
+  <footer class="foot"><span>ParkSmart &middot; CS372 Human Computer Interaction semester project</span><span>All data is demo data stored in your browser.</span></footer>
+</section>
+
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script>
+(function () {
+  var PS = window.PS, reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+
+  /* hero entrance (fail-safe) */
+  var v = $('#bgv'); if (reduce && v) { v.removeAttribute('autoplay'); v.pause(); }
+  document.querySelectorAll('.appear').forEach(function (el) { el.addEventListener('animationend', function () { el.classList.add('is-in'); }, { once: true }); });
+  requestAnimationFrame(function () { requestAnimationFrame(function () {
+    document.querySelectorAll('.appear').forEach(function (el) { var a = el.getAnimations ? el.getAnimations() : []; if (!a.some(function (x) { return x.playState === 'running' || x.playState === 'finished'; })) el.classList.add('is-in'); });
+  }); });
+
+  /* menu */
+  var b = $('#burger');
+  function close() { document.body.classList.remove('menu-open'); b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Open menu'); }
+  b.addEventListener('click', function () { var o = document.body.classList.toggle('menu-open'); b.setAttribute('aria-expanded', o); b.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); });
+  document.querySelectorAll('#site-nav a').forEach(function (a) { a.addEventListener('click', close); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  window.matchMedia('(min-width: 901px)').addEventListener('change', function (m) { if (m.matches) close(); });
+
+  /* count-up */
+  function countUp(el, to) {
+    if (reduce) { el.textContent = to; return; }
+    var from = 0, t0 = null, d = 1100;
+    function step(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3); el.textContent = p < 1 ? Math.round(from + (to - from) * e) : (el.dataset.count || to); if (p < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+
+  /* scroll reveal with fail-safe */
+  var io = null;
+  function showAll() { document.querySelectorAll('.reveal').forEach(function (e) { e.classList.add('in'); }); }
+  if ('IntersectionObserver' in window && !reduce) {
+    io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); if (e.target.dataset.counts) e.target.querySelectorAll('[data-count]').forEach(function (n) { countUp(n, +n.dataset.count); }); } }); }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+    document.querySelectorAll('.reveal, [data-counts]').forEach(function (e) { io.observe(e); });
+    setTimeout(function () { if (!document.querySelector('.reveal.in')) showAll(); }, 3500);
+  } else { showAll(); }
+
+  /* stat in hero */
+  function paintHero() { $('#n-free').textContent = PS.totals().free; }
+  paintHero();
+
+  /* step 1 mock: little slot grid where a slot gets picked */
+  var g = $('#mock-grid'), states = 'fftfttfffttfftfffttftfff'.split(''), html = '';
+  for (var i = 0; i < 24; i++) { var s = states[i]; html += '<i class="mc ' + (s === 't' ? 'mc-t' : 'mc-f') + (i === 10 ? ' mc-pick' : '') + '">' + (s === 't' ? PS.icon('car', 14) : '') + '</i>'; }
+  g.innerHTML = html + '<p class="mcap">Tap a free slot</p>';
+  $('#mock-qr').innerHTML = PS.qr('PS-10428');
+
+  /* stacking cards: scale and dim the card behind as the next one slides over */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.scard')), ticking = false;
+  function stack() {
+    ticking = false;
+    var wide = window.innerWidth > 760;
+    cards.forEach(function (c, i) {
+      if (reduce || !wide || i === cards.length - 1) { c.style.transform = ''; c.style.filter = ''; return; }
+      var stuck = parseFloat(getComputedStyle(c).top) || 0, next = cards[i + 1].getBoundingClientRect().top, h = c.offsetHeight;
+      var p = Math.max(0, Math.min(1, 1 - (next - stuck - 28) / h));
+      c.style.transform = 'scale(' + (1 - p * 0.06).toFixed(4) + ')'; c.style.filter = 'brightness(' + (1 - p * 0.35).toFixed(3) + ')';
+    });
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(stack); } }, { passive: true });
+  window.addEventListener('resize', stack); stack();
+
+  /* live lots + operator dashboard */
+  var row = $('#lot-row'), first = true;
+  function lotsHtml() {
+    return PS.lots().map(function (l) {
+      var st = PS.stats(l.id), a = PS.availability ? 0 : 0, ratio = st.usable ? st.free / st.usable : 0, cls = st.free === 0 || ratio < .12 ? 'bad' : ratio < .3 ? 'warn' : 'ok';
+      var label = st.free === 0 ? 'Full' : ratio < .12 ? 'Almost full' : ratio < .3 ? 'Filling up' : 'Plenty of space';
+      return '<a class="lcard reveal" href="app.html#/login?role=driver" data-counts="1"><div class="lc-top"><h3>' + PS.esc(l.name) + '</h3><span class="rate">Rs ' + l.rate + '<small>/hr</small></span></div><p class="lc-area">' + PS.esc(l.area) + ' &middot; ' + l.distance + ' km</p>' +
+        '<div class="lc-free"><b data-lot="' + l.id + '" data-count="' + st.free + '">' + st.free + '</b><span>free of ' + st.usable + '</span></div><div class="lbar"><i class="' + cls + '" style="width:' + Math.round(ratio * 100) + '%"></i></div><span class="ltag ' + cls + '">' + label + '</span></a>';
+    }).join('');
+  }
+  row.innerHTML = lotsHtml();
+  row.querySelectorAll('[data-count]').forEach(function (n) { n.textContent = '0'; });
+  row.querySelectorAll('.lcard').forEach(function (c) { if (io) io.observe(c); });
+  if (!io) { showAll(); row.querySelectorAll('[data-count]').forEach(function (n) { n.textContent = n.dataset.count; }); }
+  function updateLots() {
+    PS.lots().forEach(function (l) {
+      var st = PS.stats(l.id), c = row.querySelector('[data-lot="' + l.id + '"]'); if (!c) return;
+      var card = c.closest('.lcard'); if (!card.classList.contains('in')) return;
+      c.textContent = st.free; c.dataset.count = st.free;
+      var ratio = st.usable ? st.free / st.usable : 0, cls = st.free === 0 || ratio < .12 ? 'bad' : ratio < .3 ? 'warn' : 'ok';
+      var bar = card.querySelector('.lbar i'); bar.style.width = Math.round(ratio * 100) + '%'; bar.className = cls;
+      var tag = card.querySelector('.ltag'); tag.className = 'ltag ' + cls; tag.textContent = st.free === 0 ? 'Full' : ratio < .12 ? 'Almost full' : ratio < .3 ? 'Filling up' : 'Plenty of space';
+    });
+  }
+
+  var dash = $('#dash');
+  function paintDash() {
+    var t = PS.totals(), r = 52, c = 2 * Math.PI * r, off = c * (1 - t.occupancy / 100);
+    dash.innerHTML = '<div class="d-top"><span class="live"><i></i>Live</span><span>Operations dashboard</span></div><div class="d-main"><svg viewBox="0 0 120 120" class="d-ring"><circle cx="60" cy="60" r="' + r + '" class="rbg"/><circle cx="60" cy="60" r="' + r + '" class="rfg" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '" transform="rotate(-90 60 60)"/><text x="60" y="63" text-anchor="middle">' + t.occupancy + '%</text></svg><div class="d-bars">' +
+      PS.lots().map(function (l) { var st = PS.stats(l.id); return '<div><div class="d-l"><span>' + PS.esc(l.name.split(' ').slice(0, 2).join(' ')) + '</span><b>' + st.occupancy + '%</b></div><div class="lbar"><i class="' + (st.occupancy >= 90 ? 'bad' : st.occupancy >= 70 ? 'warn' : 'ok') + '" style="width:' + st.occupancy + '%"></i></div></div>'; }).join('') + '</div></div><div class="d-alert">' + PS.icon('info', 16) + ' ' + t.blocked + ' slots closed for maintenance</div>';
+  }
+  paintDash();
+  PS.subscribe(function () { paintHero(); updateLots(); paintDash(); });
+  PS.startLive();
+})();
+</script>
+</body>
+</html>
